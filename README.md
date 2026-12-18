@@ -18,7 +18,7 @@
 ## 🚀 快速开始
 
 - 1.解压 Motion-Overlay-便携版.zip 到任意目录（路径含中文亦可）。
-- 2.双击 启动 Motion Overlay.bat（推荐）或直接双击 electron.exe。
+- 2.双击 启动 Motion Overlay Studio.exe。
 
 ---
 

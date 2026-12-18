@@ -17,9 +17,9 @@
 
 ## 🚀 快速开始
 
-1.解压 Motion-Overlay-便携版.zip 到任意目录（路径含中文亦可）。
-2.双击 启动 Motion Overlay.bat（推荐）或直接双击 electron.exe。
-3.无需安装 Node.js / Electron / FFmpeg，全部依赖已内置。
+- 1.解压 Motion-Overlay-便携版.zip 到任意目录（路径含中文亦可）。
+- 2.双击 启动 Motion Overlay.bat（推荐）或直接双击 electron.exe。
+- 3.无需安装 Node.js / Electron / FFmpeg，全部依赖已内置。
 
 ### 使用流程
 
